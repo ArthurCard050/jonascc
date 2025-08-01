@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  font-weight: 200;
+}
+.background{
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    z-index: -1;
+    opacity: 1;
+    scale: 0.8;
+}
+input[type="checkbox"]{
+  width: 10px;
+  height: 10px;
+  margin: 10px;
+  scale: 0.5;
+  accent-color: #000;
+}
+button{
+  opacity: 0.7;
+  transition: all .5s;
+}
+button:disabled{
+  background-color: #ccc!important;
+  color: #444!important;
+}
+button:hover{
+  opacity: 1;
+  transition: all .5s;
+}
+.displayNone{
+    display: none!important;
+}
+.displayFlex{
+    display: flex!important;
+}
+a{
+  color: #e67e22;
+}

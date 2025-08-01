@@ -1,0 +1,34 @@
+.container-loading{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.container-progressbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+}
+.progress{
+    width: 0%;
+    height: 10px;
+    background-color: #FF9C00;
+}
+.progress-container{
+    margin: 10px 0px;
+    width: 200px;
+    height: 10px;
+    background-color: #EFEFEF;
+}
+.img-logo{
+    background-image: url(./Logo.png);
+    width: 200px;
+    height: 200px;
+    background-size: cover;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+}

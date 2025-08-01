@@ -1,0 +1,96 @@
+.container-close-links-config-coding{
+    background-color: #000;
+    width: 100%;
+    height: 100vh;
+    opacity: 0.5;
+    position: fixed;
+    top: 0;
+    z-index: 2;
+}
+.container-links-config-coding{
+    position: fixed;
+    top: 0px;
+    width: 1280px;
+    height: 900px;
+    background-color: #fff;
+    z-index: 3;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow-x: scroll;
+}
+.container-links-config-coding select{
+    margin-top: 20px;
+}
+.container-input-url-links-config-coding{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    margin-top: 15px;
+    flex-direction: column;
+}
+.container-input-url-links-config-coding input[type="text"]{
+    width: 900px;
+    outline: none;
+    padding: 5px 10px;
+    text-align: center;
+}
+.container-buttons-links-config-coding button{
+    width: 200px;
+    height: 50px;
+    margin: 10px;
+    cursor: pointer;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+}
+.container-link-screen{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.container-buttons-actions-link-config-coding{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container-buttons-actions-link-config-coding button{
+    padding: 5px 10px;
+    cursor: pointer;
+    border: solid 1px #ccc;
+    margin: 5px;
+    border-radius: 10px;
+}
+.background-color-green{
+    background-color: #27ae60;
+    color: #fff;
+}
+.container-link-screen img{
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    margin: 5px;
+}
+.container-dataset-id-and-value input{
+    outline: none;
+    height: 30px;
+    border: solid 1px #ccc;
+}
+.container-dataset-id-and-value button{
+    height: 30px;
+    width: 120px;
+    border: solid 1px #ccc;
+    cursor: pointer;
+}
+.container-input-url-links-config-coding button{
+    width: 200px;
+    height: 30px;
+    margin: 10px;
+    border: solid 1px #ccc;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.container-screen-link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

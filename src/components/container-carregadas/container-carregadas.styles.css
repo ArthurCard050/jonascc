@@ -1,0 +1,62 @@
+.container-carregadasbox .container-carregadasbox-columns{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    font-size: 10px;
+    border: solid 1px #ccc;
+    border-radius: 6px;
+    padding: 5px;
+}
+.container-carregadasbox .container-carregadasbox-columns .column{
+    width: 110px;
+}
+.container-carregadasbox-values{
+    width: 100%;
+    display: flex;
+    align-content: baseline;
+    font-size: 10px;
+    padding: 5px;
+}
+.container-carregadasbox{
+    height: 300px;
+    overflow-y: scroll;
+}
+.container-carregadasbox-values .value{
+    width: 110px;
+}
+.value img{
+    height: 15px;
+}
+.container-carregadasbox-values:hover{
+    background-color: #e7e7e7;
+}
+.container-carregadasbox button{
+    background-color: #2C3E50;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0px 5px;
+    cursor: pointer;
+}
+.container-banco-info{
+    background-color: #2C3E50;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+.container-banco-info p{
+    font-weight: 500;
+}
+.container-copy-allCarregadasbox{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.container-copy-allCarregadasbox button{
+    width: 200px;
+    height: 20px;
+    background-color: #e67e22;
+    font-weight: 500;
+}

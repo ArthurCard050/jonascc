@@ -1,0 +1,60 @@
+.container-lives .container-lives-columns{
+    display: flex;
+    width: 100%;
+    flex-direction: row;
+    font-size: 10px;
+    border: solid 1px #ccc;
+    border-radius: 6px;
+    padding: 5px;
+}
+.container-lives .container-lives-columns .column{
+    width: 110px;
+}
+.container-lives-values{
+    width: 100%;
+    display: flex;
+    align-content: baseline;
+    font-size: 10px;
+    padding: 5px;
+}
+.container-lives{
+    height: 300px;
+    overflow-y: scroll;
+}
+.container-lives-values .value{
+    width: 110px;
+
+}
+.container-lives-values:hover{
+    background-color: #e7e7e7;
+}
+.container-lives button{
+    background-color: #2C3E50;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 0px 5px;
+    cursor: pointer;
+}
+.container-banco-info{
+    background-color: #2C3E50;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+.container-banco-info p{
+    font-weight: 500;
+}
+.container-copy-allLives{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.container-copy-allLives button{
+    width: 200px;
+    height: 20px;
+    background-color: #2ecc71;
+    font-weight: 500;
+}
